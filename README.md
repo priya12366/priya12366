@@ -1,45 +1,62 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7dd3fc&height=220&section=header&text=Priya%20Chaurasiya&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=CS%20(Data%20Science)%20Undergraduate%20%7C%20Aspiring%20Software%20Engineer%20%7C%20Full-Stack%20%26%20GenAI%20Developer&descSize=15&descAlignY=57&animation=twinkling" alt="Priya Chaurasiya, Computer Science (Data Science) Undergraduate, Aspiring Software Engineer, Full-Stack and Generative AI Developer" />
+# PRIYA CHAURASIYA
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Building+multi-agent+and+RAG+systems;Developing+full-stack+apps+with+React+and+FastAPI;Automating+document+comparison+with+Python;Learning+Generative+AI+and+LLMs" alt="Multi-agent and RAG systems, full-stack apps, document automation and Generative AI" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;Full-Stack+Development;AI%2FML+%7C+Multi-Agent+Systems+%7C+RAG;Python+%7C+React+%7C+FastAPI" alt="Typing Animation" />
 
-<p>
-  <img src="https://img.shields.io/badge/Open%20to-Work-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Open to work" />
-  <img src="https://komarev.com/ghpvc/?username=priya12366&color=7dd3fc&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/priya12366?style=for-the-badge&color=7dd3fc&labelColor=0f172a&label=Followers" alt="GitHub followers" />
-</p>
+<br>
+
+<img src="https://img.shields.io/badge/B.TECH-CSE%20(Data%20Science)-7dd3fc?style=for-the-badge&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/COLLEGE-GCET-7dd3fc?style=for-the-badge&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/2023--2027-7dd3fc?style=for-the-badge" />
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/priya-chaurasiya-92a792285/">
+<img src="https://img.shields.io/badge/LinkedIn-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=0f172a" />
+</a>
+<a href="https://github.com/priya12366">
+<img src="https://img.shields.io/badge/GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=0f172a" />
+</a>
+<a href="https://leetcode.com/u/Priyachaurasiya123/">
+<img src="https://img.shields.io/badge/LeetCode-7dd3fc?style=for-the-badge&logo=leetcode&logoColor=0f172a" />
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Open%20to-Work-7dd3fc?style=for-the-badge&labelColor=0f172a" />
+<img src="https://img.shields.io/github/followers/priya12366?style=for-the-badge&color=7dd3fc&labelColor=0f172a&label=Followers" />
+<img src="https://komarev.com/ghpvc/?username=priya12366&color=7dd3fc&style=for-the-badge&label=PROFILE+VIEWS" />
 
 </div>
 
-## 👩‍💻 Who I Am
+---
 
-```typescript
-const priya = {
-  title: "CS (Data Science) Undergraduate | Aspiring Software Engineer | Full-Stack & Generative AI Developer",
-  stack: {
-    languages: ["Python", "C++", "SQL", "JavaScript"],
-    frontend: ["React.js", "HTML5", "CSS3", "Tailwind CSS"],
-    backend: ["FastAPI", "REST APIs", "JWT Authentication"],
-    databases: ["MySQL", "SQLite", "ChromaDB"],
-    genAI: ["LLMs", "LangChain", "LangGraph", "Groq", "Ollama", "RAG", "Multi-Agent Systems"],
-  },
-  launchedProjects: ["AgentFlow AI", "SellerMetrics", "PDF Comparison System"],
-  certifications: [
-    "Machine Learning Specialization - Coursera (Andrew Ng)",
-    "Web Development - Apna College",
-  ],
-  status: {
-    education: "B.Tech CSE (Data Science), 2023-2027",
-    learning: ["Generative AI", "LLMs", "RAG", "Advanced software development"],
-  },
-  openTo: [
-    "Software Engineering opportunities",
-    "Python and Backend Development roles",
-    "Full-Stack Development roles",
-    "Generative AI and AI/ML internships",
-  ],
-};
+## About
+
+I am a **Computer Science and Engineering (Data Science) undergraduate at Galgotias College of Engineering and Technology (2023–2027)** with a strong interest in software engineering, full-stack development, and artificial intelligence.
+
+My technical interests include **backend engineering, full-stack development, REST API development, data analytics, machine learning, and Generative AI**. I enjoy building practical software solutions that address real-world problems.
+
+My work combines modern development technologies such as **Python, C++, React.js, FastAPI, MySQL, REST APIs, and JWT Authentication** with AI technologies including **LangChain, LangGraph, Groq, Ollama, ChromaDB, and RAG**.
+
+During my software development internship at **Aithent Technologies Pvt. Ltd.**, I contributed to an automated PDF comparison system focused on document processing, structural matching, data extraction, and report generation.
+
+Currently, I am exploring **Large Language Models (LLMs), multi-agent architectures, Retrieval-Augmented Generation (RAG), and scalable software development** while strengthening my data structures, algorithms, and problem-solving skills.
+
+### Open To
+
+- Software Engineering / SDE Roles
+- Python Development
+- Backend Engineering
+- Full-Stack Development
+- AI/ML Engineering
+- Generative AI & Agentic AI
+- Open-Source Collaboration
+
+---
+
 ```
 
 ## 🚀 Featured Projects

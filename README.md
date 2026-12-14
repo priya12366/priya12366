@@ -57,8 +57,6 @@ Currently, I am exploring **Large Language Models (LLMs), multi-agent architectu
 
 ---
 
-```
-
 ## 🚀 Featured Projects
 
 ### 🤖 AgentFlow AI: Multi-Agent Generative AI System
